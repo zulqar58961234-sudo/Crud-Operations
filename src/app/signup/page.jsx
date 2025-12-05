@@ -1,6 +1,7 @@
 "use client";
 import { SignUp } from "../actions/signup";
 import { useState } from "react";
+import { useRouter } from "next/navigation";
 export default function SignupPage() {
 
 const[name, Setname] = useState("")
@@ -8,7 +9,7 @@ const[email,Setemail] = useState("")
 const[password,Setpassword] = useState("")
 const[message,Setmessage] = useState("")
 const[loading,Setloading] = useState(false)
-
+const router = useRouter();
 async function HandleSubmit(e) {
   e.preventDefault();
   Setloading(true)
@@ -18,6 +19,7 @@ async function HandleSubmit(e) {
   Setname("")
   Setemail("")
   Setpassword("")
+  router.push("/dashboard")
 }
 
   return (

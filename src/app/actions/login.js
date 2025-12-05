@@ -25,6 +25,7 @@ export default async function LogIn({email , password}) {
         httpOnly:true,
         secure:true,
         path:"/"
-    })
-      redirect("/dashboard")
+    });
+    return {success:"login successfully"}
+      
 }

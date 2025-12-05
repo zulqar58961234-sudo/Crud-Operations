@@ -17,7 +17,7 @@ async function HandleSubmit(e) {
   e.preventDefault();
   Setloading(true)
   const res = await LogIn({email , password})
-  Setmessage(res . error || res . success)
+  Setmessage(res?.error || res?.success || "Something went wrong")
   Setloading(false)
   Setemail("")
   Setpassword("")

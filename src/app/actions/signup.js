@@ -1,7 +1,7 @@
 "use server"
 export async function SignUp({name, email , password}){
     if(!name || !email || !password){
-        return (error,"Sab Kuch Likh Bahi")
+        return {error:"Sab Kuch Likh Bahi"}
     }
     try{
         await prisma.user.create({
